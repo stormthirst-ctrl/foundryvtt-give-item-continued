@@ -1,0 +1,49 @@
+name: Release
+
+# Publish a release on GitHub with a tag like v1.0.1 and this workflow builds and attaches
+# module.json and module.zip to it, with the version and URLs filled in.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fill in module.json from the tag
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          VERSION="${TAG#v}"
+          BASE="https://github.com/${REPO}"
+          jq --arg version "$VERSION" \
+             --arg url "$BASE" \
+             --arg manifest "$BASE/releases/latest/download/module.json" \
+             --arg download "$BASE/releases/download/$TAG/module.zip" \
+             '.version = $version
+              | .url = $url
+              | .bugs = ($url + "/issues")
+              | .readme = ($url + "#readme")
+              | .changelog = ($url + "/blob/main/CHANGELOG.md")
+              | .manifest = $manifest
+              | .download = $download' \
+             module.json > module.tmp.json
+          mv module.tmp.json module.json
+          cat module.json
+
+      - name: Build module.zip
+        run: zip -r module.zip module.json LICENSE README.md CHANGELOG.md scripts styles lang
+
+      - name: Attach files to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.release.tag_name }}
+          files: |
+            module.json
+            module.zip

@@ -1,0 +1,9 @@
+Port Give Item to Foundry VTT v14 and dnd5e 6
+
+Rewrite of Sepichat's FoundryVTT-GiveItem v2.1.1
+(https://github.com/Sepichat/FoundryVTT-GiveItem, GPL-3.0) for
+current Foundry and D&D 5e: ApplicationV2 sheet hooks, DialogV2,
+system.* data paths, single-recipient socket flow, container contents.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_013ALbkMYYtYnhujUdxJyhz4

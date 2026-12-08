@@ -1,0 +1,55 @@
+{
+  "id": "give-item-continued",
+  "title": "Give Item (Continued)",
+  "description": "Lets a player offer an item or coins from their character to another player's character, who can accept or decline. A Foundry VTT v14 / D&D 5e port of Sepichat's unmaintained \"Give item to another player\" module.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Andrew",
+      "url": "https://github.com/stormthirst-ctrl",
+      "flags": {}
+    },
+    {
+      "name": "Sepichat (original module)",
+      "url": "https://github.com/Sepichat/FoundryVTT-GiveItem",
+      "flags": {}
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0",
+          "verified": "6.1.2"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/give-item.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": true,
+  "license": "LICENSE",
+  "readme": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued#readme",
+  "changelog": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued/blob/main/CHANGELOG.md",
+  "url": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued",
+  "bugs": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued/issues",
+  "manifest": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued/releases/latest/download/module.json",
+  "download": "https://github.com/stormthirst-ctrl/foundryvtt-give-item-continued/releases/download/v1.0.0/module.zip"
+}

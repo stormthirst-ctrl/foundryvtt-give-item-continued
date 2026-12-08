@@ -1,0 +1,43 @@
+{
+  "GIVEITEM": {
+    "Give": "Give to…",
+    "GiveCurrency": "Give coins to…",
+    "Offline": "offline",
+    "Settings": {
+      "ChatLog": {
+        "Name": "Log trades in chat",
+        "Hint": "Whisper a short note to the GM and both players whenever a trade completes."
+      }
+    },
+    "Dialog": {
+      "GiveItemTitle": "Give {name}",
+      "GiveCurrencyTitle": "Give coins",
+      "Recipient": "Give to",
+      "Quantity": "Quantity",
+      "QuantityHint": "You have {quantity}.",
+      "ContainerHint": "Containers are given whole, along with everything inside them.",
+      "Offer": "Offer",
+      "IncomingTitle": "Incoming trade",
+      "IncomingBody": "<strong>{giver}</strong> wants to give <strong>{target}</strong> {offer}. Accept?",
+      "Accept": "Accept",
+      "Decline": "Decline"
+    },
+    "Notify": {
+      "NoRecipients": "There are no other player characters to give to. Each player needs a character assigned in their User Configuration.",
+      "NoneOnline": "None of the other players' characters have an owner online right now.",
+      "RecipientOffline": "{name}'s player is not online.",
+      "InvalidQuantity": "Enter a whole number between 1 and {max}.",
+      "InvalidCurrency": "Enter whole, non-negative amounts, at least one above zero, and no more than you have.",
+      "Offered": "Offered {offer} to {target}. Waiting for them to accept…",
+      "Declined": "{target} declined {offer}.",
+      "Unavailable": "The trade with {target} could not be completed: {reason}",
+      "ReasonNotOwner": "the recipient's player no longer owns that character",
+      "ReasonGone": "the item is no longer in your inventory",
+      "ReasonNotEnough": "you no longer have enough",
+      "ReasonActorGone": "one of the characters no longer exists",
+      "Given": "{target} accepted {offer}.",
+      "Received": "{target} received {offer} from {source}.",
+      "ChatLog": "<strong>{source}</strong> gave <strong>{target}</strong> {offer}."
+    }
+  }
+}

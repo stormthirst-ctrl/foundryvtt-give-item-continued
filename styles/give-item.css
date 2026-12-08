@@ -1,0 +1,25 @@
+/* Give Item (Continued) */
+
+.give-item-continued-dialog .form-group .hint {
+  flex: 0 0 100%;
+  margin: 0.25rem 0 0;
+  font-size: var(--font-size-12, 12px);
+  color: var(--color-text-secondary, inherit);
+}
+
+.give-item-continued-dialog .currency-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  gap: 0.5rem;
+}
+
+.give-item-continued-dialog .currency-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: var(--font-size-12, 12px);
+}
+
+.give-item-continued-dialog .currency-grid input {
+  text-align: center;
+}
